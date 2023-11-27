@@ -12,10 +12,17 @@ Le code pour les AMU est simplement [AMU].
 * charger tous les patients actifs
 * filtrer sur code [AMU] 
 * cacher les colonnes non nécessaires comme genre, email, tel pour éviter qu'ils sont exportés. > GDPR demande de toujours minimaliser les données exportées. 
-* exporter comme CSV vers dossier 'EXPORTS TRIMESTRIELS'
+* exporter comme CSV vers un dossier sous 'EXPORTS TRIMESTRIELS'
 
 # exporter RDV depuis MediList
 * Dans Outils > Rapports > Statistiques > Agenda 
 * Sélectionner les options :
 ![image](https://github.com/KoenLeNoyer/Facturation-/assets/150908102/d11e22c6-2875-4585-82d9-7876e92c3fb2)
 * [Télécharger]
+* enregistre l'Excel aussi dans le dossier sous 'EXPORTS TRIMESTRIELS'
+
+# Nettoyer la liste des RDV
+* ouvre l'Excel, active la modification, 
+* efface colonne A 'Patient ID' (et éventuellement efface aussi les colonnes 'Créateur du RDV', 'heure du RDV', 'Durée')
+* *efface la colonne 'Spécialité'* car cette colonne est *fausse*, elle est liée au créateur de la place dans l'agenda, pas au présentateur qui fait le RDV! ce bug a été signalé déjà multiple fois a Medispring depuis juin 2022, mais reste malheureusement non résolu.  
+* enregistre et rouvre le fichier (cela diminue la taille du fichier bcp, après Excel sera plus responsive).
