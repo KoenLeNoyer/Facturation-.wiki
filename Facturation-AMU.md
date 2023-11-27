@@ -25,7 +25,13 @@ Le code pour les AMU est simplement [AMU].
 * ouvre l'Excel, active la modification, 
 * efface colonne A 'Patient ID' 
 * *Optionnellement : efface autres colonnes inutiles: 'Créateur du RDV', 'heure du RDV', 'Durée', 'En retard', 'Présent en salle d'attente',  'En cours de consultation'*
+## bug spécialité
 * **efface la colonne 'Spécialité'** car cette colonne est **fausse**, elle est liée au créateur de la place dans l'agenda, pas au présentateur qui fait le RDV! *Ce bug a été signalé déjà multiple fois à MediSpring depuis juin 2022, mais reste malheureusement non résolu.*  
+* Rajoute une nouvelle colonne 'Spécialisme' à côté de l'agenda
+* dans la nouvelle colonne 'Spécialisme', met M, K, I ou AS basé sur la colonne 'agenda'
+        * méthode simple : utiliser les filtres en haut, sélectionne d'abord tous les médecins et met M, après fait le même pour autres disciplines
+        * méthode avancée : fait un tableau / lookup table dans un deuxième onglet avec tous les prestateurs et le code M, K ou I derière. Utilise la formule RECHERCHEV.
+        * l'avantage du méthode avancé est que tu peux réutiliser le tableau / lookup table la fois prochian. 
 * enregistre, ferme et rouvre le fichier (cela diminue la taille du fichier bcp, après Excel sera plus responsive).
 * met les auto-filtres sur les données 'Données > Filtrer'
 
@@ -46,9 +52,6 @@ Le code pour les AMU est simplement [AMU].
 * *Optionnellement* : efface tous les colones sur le statut du rendez-vous (oui/non)
 * en idéal, tu n'as que 5 colonnes restantes : Patient id, Date de naissance, Date de rendez-vous, Type de consultation, Agenda
 * enregistre, ferme et rouvre le fichier (cela diminue la taille du fichier bcp, après Excel sera plus responsive).
-* Rajoute une colonne 'Spécialisme' à côté de l'agenda :
-   * met M, K, I ou AS
-        * méthode simple : utiliser les filtres en haut, sélectionne d'abord tous les médecins et met M, après fait le même pour autres disciplines
-        * méthode avancée : fait un tableau / lookup table dans un deuxième onglet avec tous les prestateurs et le code M, K ou I derière. Utilise la formule RECHERCHEV.
+
  
 
