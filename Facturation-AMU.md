@@ -21,6 +21,20 @@ Le code pour les AMU est simplement [AMU].
 * [Télécharger]
 * enregistre l'Excel aussi dans le dossier sous 'EXPORTS TRIMESTRIELS'
 
+- prépare la liste des AMUs:
+  - ferme tous les excels ouverts (pour éviter un bug sur l'encodage des caractères en Excel)
+  - ouvre le CSV export de Medilist dans Notepad.
+  - copie tout le contenu (ctrl+A, CTRL+C)
+  - dans un nouveau excel, col les données dans A1.
+  - convertir en colonnes:
+    - Sélectionne la colonne A et fait dans la barre en haut 'Données' > 'Convertir'
+    - délimité et [suivante]
+    - point-virgule et [suivante]
+    - dans le troisième onglet, tu peux indiquer le type de données pour chaque colonne. Je mets tout sur 'texte' et les dates sur date AMJ, mais c'est optionnelle.
+  — Insert une colonne 'Nom complet' après Firstname et colle le nom et prénom ensemble.
+
+
+
 # Nettoyer la liste des RDV
 ## Nettoyage vite vite
 * ouvre l'Excel, active la modification, 
@@ -58,6 +72,9 @@ Le code pour les AMU est simplement [AMU].
 ## Nettoyage final
 * *Optionnellement* : efface tous les colones sur le statut du rendez-vous (oui/non)
 * en idéal, tu n'as que 5 colonnes restantes : Patient id, Date de naissance, Date de rendez-vous, Type de consultation, Agenda
+
+
+# Filtrer la liste des RDV sur AMU
 
 
  
