@@ -30,7 +30,9 @@ Le code pour les AMU est simplement [AMU].
 
 ## bug spécialité
 * **efface la colonne 'Spécialité'** car cette colonne est **fausse**, elle est liée au créateur de la place dans l'agenda, pas au présentateur qui fait le RDV! *Ce bug a été signalé déjà multiple fois à MediSpring depuis juin 2022, mais reste malheureusement non résolu.*  
-* Rajoute une nouvelle colonne 'Spécialisme' à côté de l'agenda
+
+* Rajoute une nouvelle colonne 'Spécialisme' à côté de la colonne 'agenda'
+
 * dans la nouvelle colonne 'Spécialisme', met M, K, I ou AS basé sur la colonne 'agenda'
         * méthode simple : utiliser les filtres en haut, sélectionne d'abord tous les médecins et met M, après fait le même pour autres disciplines
         * méthode avancée : fait un tableau / lookup table dans un deuxième onglet avec tous les prestateurs et le code M, K ou I derière. Utilise la formule RECHERCHEV.
