@@ -25,7 +25,8 @@ Le code pour les AMU est simplement [AMU].
     - délimité et [suivante]
     - point-virgule et [suivante]
     - dans le troisième onglet, tu peux indiquer le type de données pour chaque colonne. Je mets tout sur 'texte' et les dates sur date AMJ, mais c'est optionnelle.
-  — Insert une colonne 'Nom complet' après Firstname et colle le nom et prénom ensemble.
+  - Insert une colonne 'Nom complet' après Firstname et colle le nom et prénom ensemble.
+  - enregistre comme fichier xlsx.
 
 
 # exporter RDV depuis MediSpring
@@ -75,8 +76,18 @@ Le code pour les AMU est simplement [AMU].
 * en idéal, tu n'as que 5 colonnes restantes : Patient id, Date de naissance, Date de rendez-vous, Type de consultation, Agenda
 
 
-# Filtrer la liste des RDV sur AMU
-
+# Joindre la liste des RDV avec la liste des AMU
+ouvre les deux listes en excel. 
+La liste des RDV sera la base, la liste des AMU le 'lookup table' pour la rechercheVerticale.
+  - Dans la liste des RDV:
+    - ajoute une colonne 'AMU'
+    - dans colonne 'AMU' fait un rechercheV vers la colonne avec les noms complets dans la liste des AMU (dans l'autre excel!)
+    - exemple de la formule: =RECHERCHEV(A2;'[liste patients AMU.xlsx]Feuil1'!$F:$F;1;FAUX)
+    - les arguments de la formule RECHERCHEV:
+      - valeur à rechercher (donc le nom complet dans le fichier RDV)
+      - La zone de recherche : donc les colonnes dans le fichier AMU ou on trouve le nom complet et éventuellement des colonnes en plus si on veut retourner des autres colonnes que la colonne de recherche.)
+      - colonnes de retour: dans les colonnes à rechercher, le numéro (donc chiffre) de la collone à retourner
+      - n'oubliez pas le faux au final! sinon, le recherche sera approximative. 
 
  
 
