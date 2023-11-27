@@ -23,6 +23,19 @@ Le code pour les AMU est simplement [AMU].
 
 # Nettoyer la liste des RDV
 * ouvre l'Excel, active la modification, 
-* efface colonne A 'Patient ID' (et éventuellement efface aussi les colonnes 'Créateur du RDV', 'heure du RDV', 'Durée')
-* **efface la colonne 'Spécialité'** car cette colonne est **fausse**, elle est liée au créateur de la place dans l'agenda, pas au présentateur qui fait le RDV! *Ce bug a été signalé déjà multiple fois a Medispring depuis juin 2022, mais reste malheureusement non résolu.*  
+* efface colonne A 'Patient ID' (et éventuellement efface aussi les colonnes inutiles : 'Créateur du RDV', 'heure du RDV', 'Durée', 'En retard')
+* **efface la colonne 'Spécialité'** car cette colonne est **fausse**, elle est liée au créateur de la place dans l'agenda, pas au présentateur qui fait le RDV! *Ce bug a été signalé déjà multiple fois à MediSpring depuis juin 2022, mais reste malheureusement non résolu.*  
 * enregistre et rouvre le fichier (cela diminue la taille du fichier bcp, après Excel sera plus responsive).
+* enlever les RDV annulés ou non venus :
+    * méthode A (le plus simple, mais prend plus de temps)
+        * filtre la liste sur 'Annulé par le patient' = oui => efface ces lignes
+        * filtre la liste sur 'Annulé par le patient tardivement' = oui => efface ces lignes
+        * filtre la liste sur 'Annulé par le médecin' = oui => efface ces lignes
+        * filtre la liste sur 'Pas venu' = oui => efface ces lignes
+    * méthode B (plus difficile, mais rapide et moins chance d'erreur)
+        * remplace (ctrl+h) tous les OUI par 1 (on s'en fout des NON)
+        * Insérez une colonne après colonne 'pas venu' et dedans fait la somme des **4** colonnes *(Annulé par le patient, Annulé par le patient tardivement, Annulé par le médecin, Pas venu)*
+        * filtrer sur cette nouvelle colonne : si la somme est plus que 0 c'est un rendez-vous à ne pas facturer. 
+        * efface les lignes à ne pas facturer. 
+
+
