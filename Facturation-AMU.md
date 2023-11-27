@@ -120,6 +120,7 @@ Pour faire des attestations sur papier:
   - 101076 pour consultation normal
   - 103132 pour visite à domicile
   - 101732 pour téléconsultation (post-covid)
+  - [Nomensoft INAMI](https://webappsa.riziv-inami.fgov.be/Nomen/fr/search)
 
 Pour envoyer vers le CPAS: 
 - dans les auto-filtres: je trie d'abord sur date de RDV et après sur Nom du patient. 
