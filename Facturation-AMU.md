@@ -22,9 +22,12 @@ Le code pour les AMU est simplement [AMU].
 * enregistre l'Excel aussi dans le dossier sous 'EXPORTS TRIMESTRIELS'
 
 # Nettoyer la liste des RDV
+## Nettoyage vite vite
 * ouvre l'Excel, active la modification, 
 * efface colonne A 'Patient ID' 
 * *Optionnellement : efface autres colonnes inutiles: 'Créateur du RDV', 'heure du RDV', 'Durée', 'En retard', 'Présent en salle d'attente',  'En cours de consultation'*
+* enregistre, ferme et rouvre le fichier (cela diminue la taille du fichier bcp, après Excel sera plus responsive).
+
 ## bug spécialité
 * **efface la colonne 'Spécialité'** car cette colonne est **fausse**, elle est liée au créateur de la place dans l'agenda, pas au présentateur qui fait le RDV! *Ce bug a été signalé déjà multiple fois à MediSpring depuis juin 2022, mais reste malheureusement non résolu.*  
 * Rajoute une nouvelle colonne 'Spécialisme' à côté de l'agenda
@@ -32,7 +35,8 @@ Le code pour les AMU est simplement [AMU].
         * méthode simple : utiliser les filtres en haut, sélectionne d'abord tous les médecins et met M, après fait le même pour autres disciplines
         * méthode avancée : fait un tableau / lookup table dans un deuxième onglet avec tous les prestateurs et le code M, K ou I derière. Utilise la formule RECHERCHEV.
         * l'avantage du méthode avancé est que tu peux réutiliser le tableau / lookup table la fois prochian. 
-* enregistre, ferme et rouvre le fichier (cela diminue la taille du fichier bcp, après Excel sera plus responsive).
+
+## netoyage avec filtres
 * met les auto-filtres sur les données 'Données > Filtrer'
 
 * enlever les 'type de RDV' non-consultations : par exemple réunion interne, tâche, renouvellement ordonnance, etc.
@@ -48,10 +52,11 @@ Le code pour les AMU est simplement [AMU].
         * Insérez une colonne après colonne 'pas venu' et dedans fait la somme des **4** colonnes devant *(Annulé par le patient, Annulé par le patient tardivement, Annulé par le médecin, Pas venu)*
         * filtrer sur cette nouvelle colonne : si la somme est plus que 0, c'est un rendez-vous à ne pas facturer. 
         * efface les lignes à ne pas facturer. 
- 
+
+## Nettoyage final
 * *Optionnellement* : efface tous les colones sur le statut du rendez-vous (oui/non)
 * en idéal, tu n'as que 5 colonnes restantes : Patient id, Date de naissance, Date de rendez-vous, Type de consultation, Agenda
-* enregistre, ferme et rouvre le fichier (cela diminue la taille du fichier bcp, après Excel sera plus responsive).
+
 
  
 
