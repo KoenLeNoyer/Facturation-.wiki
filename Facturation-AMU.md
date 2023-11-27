@@ -43,5 +43,6 @@ Le code pour les AMU est simplement [AMU].
         * filtrer sur cette nouvelle colonne : si la somme est plus que 0 c'est un rendez-vous à ne pas facturer. 
         * efface les lignes à ne pas facturer. 
  
+* *Optionnellement: efface tous les colones sur le statut du rendez-vous (oui/non)*
 * enregistre, ferme et rouvre le fichier (cela diminue la taille du fichier bcp, après Excel sera plus responsive).
 
