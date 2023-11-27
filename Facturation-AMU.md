@@ -12,4 +12,4 @@ Le code pour les AMU est simplement [AMU].
 * charger tous les patients actifs
 * filtrer sur code [AMU] 
 * cacher les colonnes non nécessaires comme genre, email, tel pour éviter qu'ils sont exportés. > GDPR demande de toujours minimaliser les données exportées. 
-* exporter comme CSV
+* exporter comme CSV vers dossier 'EXPORTS TRIMESTRIELS'
