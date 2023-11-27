@@ -79,15 +79,28 @@ Le code pour les AMU est simplement [AMU].
 # Joindre la liste des RDV avec la liste des AMU
 La liste des RDV sera la base, la liste des AMU le 'lookup table' pour la fonction [RechercheV](https://www.excel-pratique.com/fr/fonctions/recherchev). Ouvre les deux listes en excel. 
 
-  - Dans la liste des RDV:
-    - ajoute une colonne 'AMU'
-    - dans colonne 'AMU' fait un rechercheV vers la colonne avec les noms complets dans la liste des AMU (dans l'autre excel!)
-    - exemple de la formule: `=RECHERCHEV(A2;'[liste patients AMU.xlsx]Feuil1'!$A:$I;1;FAUX)`
-    - les arguments de la formule RECHERCHEV:
-      - **A2** = valeur à rechercher (donc le nom complet dans le fichier RDV)
-      - **'[liste patients AMU.xlsx]Feuil1'!$A:$I** = La zone de recherche : donc les colonnes dans le fichier AMU ou on trouve le nom complet et éventuellement des colonnes en plus si on veut retourner des autres colonnes que la colonne de recherche.)
-      - **1** = colonne de retour: dans les colonnes à rechercher, le numéro (donc chiffre) de la collone à retourner
-      - **FAUX** = recherche exacte, jamais oublier le faux, si non les résultats sont _non fiable_
+## ajouter status AMU dans liste des RDV
+  - Dans la liste des RDV, ajoute une colonne 'AMU'
+  - dans la colonne 'AMU' fait un rechercheV vers la colonne avec les noms complets dans la liste des AMU (dans l'autre excel!)
+  - exemple de la formule: `=RECHERCHEV(A2;'[liste patients AMU.xlsx]Feuil1'!$A:$I;1;FAUX)`
+  - les arguments de la formule RECHERCHEV:
+    - **A2** = valeur à rechercher (donc le nom complet dans le fichier RDV)
+    - **'[liste patients AMU.xlsx]Feuil1'!$A:$I** = La zone de recherche : donc les colonnes dans le fichier AMU ou on trouve le nom complet et éventuellement des colonnes en plus si on veut retourner des autres colonnes que la colonne de recherche.)
+    - **1** = colonne de retour: dans les colonnes à rechercher, le numéro (donc chiffre) de la collone à retourner
+    - **FAUX** = recherche exacte, jamais oublier le faux, si non les résultats sont _non fiable_
+
+  - Filtre la liste des RDV sur colonne 'AMU' (il faut enlever et réappliquer l'auto-filtre)
+    - les lignes avec un noms, sont des RDVs d'un AMU
+    - les lignes avec #N/A sont des RDV des autres patients > efface tous ces lignes avec #N/A
+
+Après cettes étapes, la liste des RDV sera beaucoup plus courte. Sur les >6000 RDV dans un trimestre, je terminera avec 170 RDV AMU. D'ont 100 chez les Médecins. 
+
+Enregistre l'excel, ferme-le et reouvre-le. 
+
+## ajoutez données administratives au liste des RDV
+Pour ajouter des données administratives au lignes des RDV, vous pouvez utilisez maintenant cette colonne AMU et simplement changer le troisième argument de la formule recherchev. 
+Par exemple `=RECHERCHEV(A2;'[liste patients AMU.xlsx]Feuil1'!$A:$I;*2*;FAUX)`
+
 
  
 
