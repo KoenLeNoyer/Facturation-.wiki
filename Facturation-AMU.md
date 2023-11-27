@@ -77,8 +77,8 @@ Le code pour les AMU est simplement [AMU].
 
 
 # Joindre la liste des RDV avec la liste des AMU
-ouvre les deux listes en excel. 
-La liste des RDV sera la base, la liste des AMU le 'lookup table' pour la rechercheVerticale.
+La liste des RDV sera la base, la liste des AMU le 'lookup table' pour la fonction [RechercheV](https://www.excel-pratique.com/fr/fonctions/recherchev). Ouvre les deux listes en excel. 
+
   - Dans la liste des RDV:
     - ajoute une colonne 'AMU'
     - dans colonne 'AMU' fait un rechercheV vers la colonne avec les noms complets dans la liste des AMU (dans l'autre excel!)
