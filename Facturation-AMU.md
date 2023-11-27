@@ -13,3 +13,9 @@ Le code pour les AMU est simplement [AMU].
 * filtrer sur code [AMU] 
 * cacher les colonnes non nécessaires comme genre, email, tel pour éviter qu'ils sont exportés. > GDPR demande de toujours minimaliser les données exportées. 
 * exporter comme CSV vers dossier 'EXPORTS TRIMESTRIELS'
+
+# exporter RDV depuis MediList
+* Dans Outils > Rapports > Statistiques > Agenda 
+* Sélectionner les options :
+![image](https://github.com/KoenLeNoyer/Facturation-/assets/150908102/d11e22c6-2875-4585-82d9-7876e92c3fb2)
+* [Télécharger]
