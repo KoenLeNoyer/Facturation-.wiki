@@ -113,5 +113,12 @@ Ce numéro peut être différent chez vous ! selon les manipulations faites av
 
 ## Trier la liste
 N'oublie pas de trier la liste sur Date de RDV et/ou Présentateur selon les besoins de votre équipe/CPAS. 
+
+Pour faire des attestations sur papier:
+- dans les auto-filtres : je trie d'abord sur date de RDV et après prestateur. 
+- j'ajoute une colonne code INAMI et une colonne montant (basé sur la colonne type de RDV) => diminue largement les erreurs sur les attestations ! 
+
+Pour envoyer vers le CPAS: 
+- dans les auto-filtres: je trie d'abord sur date de RDV et après sur Nom du patient. 
  
 
