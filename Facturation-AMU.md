@@ -111,6 +111,7 @@ Pour ajouter des données administratives aux lignes des RDV, vous pouvez utilis
 ```
 Ce numéro peut être différent chez vous ! selon les manipulations faites avant sur les colonnes.
 
-
+## Trier la liste
+N'oublie pas de trier la liste sur Date de RDV et/ou Présentateur selon les besoins de votre équipe/CPAS. 
  
 
