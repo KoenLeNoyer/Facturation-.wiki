@@ -98,17 +98,18 @@ Après cettes étapes, la liste des RDV sera beaucoup plus courte. Sur les >6000
 Enregistre l'excel, ferme-le et reouvre-le. 
 
 ## ajoutez données administratives à la liste des RDV
-Pour ajouter des données administratives aux lignes des RDV, vous pouvez utiliser maintenant cette colonne AMU et simplement changer le troisième argument de la formule recherchev. Cet argument est le numéro de la colonne à retourner.  
+Pour ajouter des données administratives aux lignes des RDV, vous pouvez utiliser maintenant cette colonne AMU et simplement changer le troisième argument de la formule Recherchev. Cet argument est le numéro de la colonne à retourner.  
 
-Par exemple 
+2 pour numéro dossier du patient:
 ```
 =RECHERCHEV(A2;'[liste patients AMU.xlsx]Feuil1'!$A:$I;2;FAUX)`
 ```
-Me donne le numéro du dossier du patient. 
+
+8 pour le code postal : _(très utile pour séparer la liste par CPAS!)_
 ```
 =RECHERCHEV(A2;'[liste patients AMU.xlsx]Feuil1'!$A:$I;8;FAUX)
 ```
-Me donne le code postal > très utile pour séparer la liste par CPAS! 
+Ce numéro peut être différent chez vous ! selon les manipulations faites avant sur les colonnes.
 
 
  
