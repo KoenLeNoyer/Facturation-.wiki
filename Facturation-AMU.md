@@ -25,7 +25,7 @@ Le code pour les AMU est simplement [AMU].
 ## Nettoyage vite vite
 * ouvre l'Excel, active la modification, 
 * efface colonne A 'Patient ID' 
-* *Optionnellement : efface autres colonnes inutiles: 'Créateur du RDV', 'heure du RDV', 'Durée', 'En retard', 'Présent en salle d'attente',  'En cours de consultation'*
+* *Optionnellement : efface autres colonnes inutiles : 'Créateur du RDV', 'heure du RDV', 'Durée', 'En retard', 'Présent en salle d'attente',  'En cours de consultation'*
 * enregistre, ferme et rouvre le fichier (cela diminue la taille du fichier bcp, après Excel sera plus responsive).
 
 ## bug spécialité
@@ -34,9 +34,9 @@ Le code pour les AMU est simplement [AMU].
 * Rajoute une nouvelle colonne 'Spécialisme' à côté de la colonne 'agenda'
 
 * dans la nouvelle colonne 'Spécialisme', met M, K, I ou AS basé sur la colonne 'agenda'
-        * méthode simple : utiliser les filtres en haut, sélectionne d'abord tous les médecins et met M, après fait le même pour autres disciplines
-        * méthode avancée : fait un tableau / lookup table dans un deuxième onglet avec tous les prestateurs et le code M, K ou I derière. Utilise la formule RECHERCHEV.
-        * l'avantage du méthode avancé est que tu peux réutiliser le tableau / lookup table la fois prochian. 
+    * méthode simple : utiliser les filtres en haut, sélectionne d'abord tous les médecins et met M, après fait le même pour autres disciplines
+    * méthode avancée : fait un tableau / lookup table dans un deuxième onglet avec tous les prestateurs et le code M, K ou I derière. Utilise la formule RECHERCHEV.
+    * l'avantage du méthode avancé est que tu peux réutiliser le tableau / lookup table la fois prochian. 
 
 ## netoyage avec filtres
 * met les auto-filtres sur les données 'Données > Filtrer'
