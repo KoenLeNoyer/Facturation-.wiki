@@ -26,7 +26,7 @@ Le code pour les AMU est simplement [AMU].
 * efface colonne A 'Patient ID' 
 * Optionnellement : efface autres colonnes inutiles: 'Créateur du RDV', 'heure du RDV', 'Durée', 'En retard', 'Présent en salle d'attente',  'En cours de consultation'
 * **efface la colonne 'Spécialité'** car cette colonne est **fausse**, elle est liée au créateur de la place dans l'agenda, pas au présentateur qui fait le RDV! *Ce bug a été signalé déjà multiple fois à MediSpring depuis juin 2022, mais reste malheureusement non résolu.*  
-* enregistre et rouvre le fichier (cela diminue la taille du fichier bcp, après Excel sera plus responsive).
+* enregistre, ferme et rouvre le fichier (cela diminue la taille du fichier bcp, après Excel sera plus responsive).
 * met les auto-filtres sur les données 'Données > Filtrer'
 
 * enlever les 'type de RDV' non-consultations : par exemple réunion interne, tâche, renouvellement ordonnance, etc.
@@ -42,7 +42,6 @@ Le code pour les AMU est simplement [AMU].
         * Insérez une colonne après colonne 'pas venu' et dedans fait la somme des **4** colonnes *(Annulé par le patient, Annulé par le patient tardivement, Annulé par le médecin, Pas venu)*
         * filtrer sur cette nouvelle colonne : si la somme est plus que 0 c'est un rendez-vous à ne pas facturer. 
         * efface les lignes à ne pas facturer. 
-    * la liste sera facilement 1/5 plus courte. 
-
-
+ 
+* enregistre, ferme et rouvre le fichier (cela diminue la taille du fichier bcp, après Excel sera plus responsive).
 
