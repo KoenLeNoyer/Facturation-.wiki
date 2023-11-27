@@ -8,20 +8,14 @@ Le code pour les AMU est simplement [AMU].
 
 
 
-# exporter liste des AMU's dans MediList
+# liste des AMU's actuels
+## dans MediList
 * charger tous les patients actifs
 * filtrer sur code [AMU] 
 * cacher les colonnes non nécessaires comme genre, email, tel pour éviter qu'ils sont exportés. > GDPR demande de toujours minimaliser les données exportées. 
 * exporter comme CSV vers un dossier sous 'EXPORTS TRIMESTRIELS'
 
-# exporter RDV depuis MediList
-* Dans Outils > Rapports > Statistiques > Agenda 
-* Sélectionner les options :
-![image](https://github.com/KoenLeNoyer/Facturation-/assets/150908102/d11e22c6-2875-4585-82d9-7876e92c3fb2)
-* [Télécharger]
-* enregistre l'Excel aussi dans le dossier sous 'EXPORTS TRIMESTRIELS'
-
-- prépare la liste des AMUs:
+## prépare la liste des AMUs:
   - ferme tous les excels ouverts (pour éviter un bug sur l'encodage des caractères en Excel)
   - ouvre le CSV export de Medilist dans Notepad.
   - copie tout le contenu (ctrl+A, CTRL+C)
@@ -33,6 +27,14 @@ Le code pour les AMU est simplement [AMU].
     - dans le troisième onglet, tu peux indiquer le type de données pour chaque colonne. Je mets tout sur 'texte' et les dates sur date AMJ, mais c'est optionnelle.
   — Insert une colonne 'Nom complet' après Firstname et colle le nom et prénom ensemble.
 
+
+
+# exporter RDV depuis MediSpring
+* Dans Outils > Rapports > Statistiques > Agenda 
+* Sélectionner les options :
+![image](https://github.com/KoenLeNoyer/Facturation-/assets/150908102/d11e22c6-2875-4585-82d9-7876e92c3fb2)
+* [Télécharger]
+* enregistre l'Excel aussi dans le dossier sous 'EXPORTS TRIMESTRIELS'
 
 
 # Nettoyer la liste des RDV
