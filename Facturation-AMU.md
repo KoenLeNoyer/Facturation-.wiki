@@ -40,9 +40,15 @@ Le code pour les AMU est simplement [AMU].
     * méthode B (avancé)
         * remplace (ctrl+h) tous les OUI par 1. *fait attention de ne pas remplacer 'oui' dans les noms (louis > l1s)*
         * Insérez une colonne après colonne 'pas venu' et dedans fait la somme des **4** colonnes devant *(Annulé par le patient, Annulé par le patient tardivement, Annulé par le médecin, Pas venu)*
-        * filtrer sur cette nouvelle colonne : si la somme est plus que 0 c'est un rendez-vous à ne pas facturer. 
+        * filtrer sur cette nouvelle colonne : si la somme est plus que 0, c'est un rendez-vous à ne pas facturer. 
         * efface les lignes à ne pas facturer. 
  
-* *Optionnellement: efface tous les colones sur le statut du rendez-vous (oui/non)*
+* *Optionnellement* : efface tous les colones sur le statut du rendez-vous (oui/non)
+* en idéal, tu n'as que 5 colonnes restantes : Patient id, Date de naissance, Date de rendez-vous, Type de consultation, Agenda
 * enregistre, ferme et rouvre le fichier (cela diminue la taille du fichier bcp, après Excel sera plus responsive).
+* Rajoute une colonne 'Spécialisme' à côté de l'agenda :
+   * met M, K, I ou AS
+        * méthode simple : utiliser les filtres en haut, sélectionne d'abord tous les médecins et met M, après fait le même pour autres disciplines
+        * méthode avancée : fait un tableau / lookup table dans un deuxième onglet avec tous les prestateurs et le code M, K ou I derière. Utilise la formule RECHERCHEV.
+ 
 
