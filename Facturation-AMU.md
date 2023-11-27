@@ -82,12 +82,12 @@ La liste des RDV sera la base, la liste des AMU le 'lookup table' pour la recher
   - Dans la liste des RDV:
     - ajoute une colonne 'AMU'
     - dans colonne 'AMU' fait un rechercheV vers la colonne avec les noms complets dans la liste des AMU (dans l'autre excel!)
-    - exemple de la formule: =RECHERCHEV(A2;'[liste patients AMU.xlsx]Feuil1'!$F:$F;1;FAUX)
+    - exemple de la formule: ´=RECHERCHEV(A2;'[liste patients AMU.xlsx]Feuil1'!$A:$I;1;FAUX)´
     - les arguments de la formule RECHERCHEV:
-      - valeur à rechercher (donc le nom complet dans le fichier RDV)
-      - La zone de recherche : donc les colonnes dans le fichier AMU ou on trouve le nom complet et éventuellement des colonnes en plus si on veut retourner des autres colonnes que la colonne de recherche.)
-      - colonnes de retour: dans les colonnes à rechercher, le numéro (donc chiffre) de la collone à retourner
-      - n'oubliez pas le faux au final! sinon, le recherche sera approximative. 
+      - **A2** = valeur à rechercher (donc le nom complet dans le fichier RDV)
+      - **'[liste patients AMU.xlsx]Feuil1'!$A:$I** = La zone de recherche : donc les colonnes dans le fichier AMU ou on trouve le nom complet et éventuellement des colonnes en plus si on veut retourner des autres colonnes que la colonne de recherche.)
+      - **1** = colonne de retour: dans les colonnes à rechercher, le numéro (donc chiffre) de la collone à retourner
+      - **FAUX** = recherche exacte, jamais oublier le faux, si non les résultats sont _non fiable_
 
  
 
