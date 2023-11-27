@@ -39,7 +39,7 @@ Le code pour les AMU est simplement [AMU].
         * filtre la liste sur 'Pas venu' = oui => efface ces lignes
     * méthode B (avancé)
         * remplace (ctrl+h) tous les OUI par 1. *fait attention de ne pas remplacer 'oui' dans les noms (louis > l1s)*
-        * Insérez une colonne après colonne 'pas venu' et dedans fait la somme des **4** colonnes *(Annulé par le patient, Annulé par le patient tardivement, Annulé par le médecin, Pas venu)*
+        * Insérez une colonne après colonne 'pas venu' et dedans fait la somme des **4** colonnes devant *(Annulé par le patient, Annulé par le patient tardivement, Annulé par le médecin, Pas venu)*
         * filtrer sur cette nouvelle colonne : si la somme est plus que 0 c'est un rendez-vous à ne pas facturer. 
         * efface les lignes à ne pas facturer. 
  
