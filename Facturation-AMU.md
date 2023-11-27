@@ -117,6 +117,9 @@ N'oublie pas de trier la liste sur Date de RDV et/ou Présentateur selon les bes
 Pour faire des attestations sur papier:
 - dans les auto-filtres : je trie d'abord sur date de RDV et après prestateur. 
 - j'ajoute une colonne code INAMI et une colonne montant (basé sur la colonne type de RDV) => diminue largement les erreurs sur les attestations ! 
+  - 101076 pour consultation normal
+  - 103132 pour visite à domicile
+  - 101732 pour téléconsultation (post-covid)
 
 Pour envoyer vers le CPAS: 
 - dans les auto-filtres: je trie d'abord sur date de RDV et après sur Nom du patient. 
