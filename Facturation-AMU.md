@@ -24,5 +24,5 @@ Le code pour les AMU est simplement [AMU].
 # Nettoyer la liste des RDV
 * ouvre l'Excel, active la modification, 
 * efface colonne A 'Patient ID' (et éventuellement efface aussi les colonnes 'Créateur du RDV', 'heure du RDV', 'Durée')
-* *efface la colonne 'Spécialité'* car cette colonne est *fausse*, elle est liée au créateur de la place dans l'agenda, pas au présentateur qui fait le RDV! ce bug a été signalé déjà multiple fois a Medispring depuis juin 2022, mais reste malheureusement non résolu.  
+* **efface la colonne 'Spécialité'** car cette colonne est **fausse**, elle est liée au créateur de la place dans l'agenda, pas au présentateur qui fait le RDV! *Ce bug a été signalé déjà multiple fois a Medispring depuis juin 2022, mais reste malheureusement non résolu.*  
 * enregistre et rouvre le fichier (cela diminue la taille du fichier bcp, après Excel sera plus responsive).
