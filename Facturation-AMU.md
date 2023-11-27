@@ -25,7 +25,7 @@ Le code pour les AMU est simplement [AMU].
     - délimité et [suivante]
     - point-virgule et [suivante]
     - dans le troisième onglet, tu peux indiquer le type de données pour chaque colonne. Je mets tout sur 'texte' et les dates sur date AMJ, mais c'est optionnelle.
-  - Insert une colonne 'Nom complet' après Firstname et colle le nom et prénom ensemble.
+  - tout à gauche, comme première colonne A, Insert une colonne 'Nom complet': dedans, tu colles le nom et prénom ensemble avec une formule comme `=E2&" "&F2`
   - enregistre comme fichier xlsx.
 
 
