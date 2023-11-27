@@ -24,7 +24,7 @@ Le code pour les AMU est simplement [AMU].
 # Nettoyer la liste des RDV
 * ouvre l'Excel, active la modification, 
 * efface colonne A 'Patient ID' 
-* Optionnellement : efface autres colonnes inutiles: 'Créateur du RDV', 'heure du RDV', 'Durée', 'En retard', 'Présent en salle d'attente',  'En cours de consultation'
+* *Optionnellement : efface autres colonnes inutiles: 'Créateur du RDV', 'heure du RDV', 'Durée', 'En retard', 'Présent en salle d'attente',  'En cours de consultation'*
 * **efface la colonne 'Spécialité'** car cette colonne est **fausse**, elle est liée au créateur de la place dans l'agenda, pas au présentateur qui fait le RDV! *Ce bug a été signalé déjà multiple fois à MediSpring depuis juin 2022, mais reste malheureusement non résolu.*  
 * enregistre, ferme et rouvre le fichier (cela diminue la taille du fichier bcp, après Excel sera plus responsive).
 * met les auto-filtres sur les données 'Données > Filtrer'
@@ -38,7 +38,7 @@ Le code pour les AMU est simplement [AMU].
         * filtre la liste sur 'Annulé par le médecin' = oui => efface ces lignes
         * filtre la liste sur 'Pas venu' = oui => efface ces lignes
     * méthode B (avancé)
-        * remplace (ctrl+h) tous les OUI par 1 (on s'en fout des NON), *fait attention de ne pas remplacer 'oui' dans les noms*
+        * remplace (ctrl+h) tous les OUI par 1. *fait attention de ne pas remplacer 'oui' dans les noms (louis > l1s)*
         * Insérez une colonne après colonne 'pas venu' et dedans fait la somme des **4** colonnes *(Annulé par le patient, Annulé par le patient tardivement, Annulé par le médecin, Pas venu)*
         * filtrer sur cette nouvelle colonne : si la somme est plus que 0 c'est un rendez-vous à ne pas facturer. 
         * efface les lignes à ne pas facturer. 
